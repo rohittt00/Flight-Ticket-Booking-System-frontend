@@ -1,0 +1,35 @@
+.hotel-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.hotel-img-box {
+  height: 220px;            /* 🔥 SAME HEIGHT FOR ALL */
+  width: 100%;
+}
+
+.hotel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* 🔥 SAME WIDTH & CROP */
+}
+
+.hotel-price {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.hotel-price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #666;
+}
+
+.hotel-rooms {
+  color: #1a9e55;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
